@@ -1,0 +1,12 @@
+{
+  "name": "aca-benchmark-premiums-by-county",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "2027 ACA marketplace premiums for 592 counties in Florida, Michigan, North Carolina, Ohio and Texas: lowest bronze and silver, benchmark, change from 2026 (CSV, JSON)",
+  "main": "lib/search.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
